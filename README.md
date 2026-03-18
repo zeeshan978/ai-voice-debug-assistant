@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⚡ AI Voice Debug Assistant
 
 An AI-powered debugging tool that converts programming errors into simple explanations and voice output.
@@ -125,3 +126,7 @@ Instagram: @_zeeshan_abdul_
 ---
 
 ## ⭐ Star this repo if you like it!
+=======
+# ai-voice-debug-assistant
+An AI-powered debugging tool that converts programming errors into simple explanations and voice output.
+>>>>>>> 0a4f6a0a5fafebbfec026ee08957d3d030c56a02
